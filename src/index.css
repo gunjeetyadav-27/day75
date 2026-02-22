@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+  background-color:rgb(26, 26, 26) ;
+}
+
+form{
+  display: flex;
+  flex-wrap: wrap;
+  /* flex-direction: column; */
+  justify-content: space-between;
+  padding: 15px;
+  /* gap: 2px; */
+
+}
+
+input{
+  width: 45%;
+  padding: 5px 10px;
+  font-size: 24px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 4px;
+  background-color: rgb(30, 30, 30);
+  border: 2px solid white;
+  border-radius: 8px;
+  color: white;
+  font-weight: 400;
+}
+button{
+  margin: 4px;
+  font-size: 24px;
+  padding: 6px 12px;
+  width: 100%;
+  background-color: rgb(22, 72, 74);
+  color: white;
+  border: 2px solid white;
+  border-radius: 8px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: 0.6s all;
+}
+
+button:active{
+  scale:0.95
+}
+
+.card{
+  width: 350px;
+  height: 430px;
+  padding: 12px;
+  margin: 12px;
+  display: flex;
+  border-radius: 10px;
+  flex-direction: column;
+  /* padding: 20px 4px; */
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+}
+.image{
+  height: 86px;
+  width: 86px;
+
+}
+img{
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  border: none;
+  object-fit: cover;
+  object-position: center;
+}
+h1{
+  font-size: 30px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  font-weight: 600;
+}
+h2{
+  font-size: 25px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(219, 219, 219);
+  font-weight: 400;
+}
+h3{
+  font-size: 20px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:rgb(134, 134, 134);
+  font-weight: 300;
+}
+.details{
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-evenly; */
+  gap: 3px;
+
+}
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card>button{
+  background-color: crimson;
+  padding: 5px 10px;
+  font-size: 15px;
+  width: fit-content;
+  border: 1px solid white;
+
+}
